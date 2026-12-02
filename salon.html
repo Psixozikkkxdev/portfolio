@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Линия — демонстрационный сайт салона красоты с прайсом и формой записи.">
+<title>Линия — салон красоты</title>
+<link rel="stylesheet" href="style.css"><script src="demo.js" defer></script>
+</head>
+<body class="salon">
+<header class="wrap top"><a class="brand" href="salon.html">линия<span class="accent">.</span></a><nav aria-label="Навигация"><a href="index.html">Портфолио</a><a href="#services">Услуги</a><a href="#booking">Запись</a></nav></header>
+<main>
+<section class="wrap demo-hero"><div class="demo-copy"><p class="eyebrow">Салон красоты</p><h1>Красота в<br>вашем ритме<span class="accent">.</span></h1><p>Стрижки, окрашивание и уход. Подберём форму и оттенок, которые легко поддерживать каждый день.</p><a class="button" href="#booking">Выбрать время</a></div><div class="demo-image salon-art" role="img" aria-label="Косметика для ухода и макияжа"></div></section>
+<section class="wrap demo-section" id="services"><div class="section-head"><h2>Услуги и цены</h2><p>Стоимость зависит от длины волос и сложности работы.</p></div>
+<div class="filters" role="group" aria-label="Категории услуг"><button type="button" aria-pressed="true" data-filter="all">Все услуги</button><button type="button" aria-pressed="false" data-filter="hair">Волосы</button><button type="button" aria-pressed="false" data-filter="care">Уход</button></div>
+<div class="service-list">
+<article data-category="hair"><div><h3>Стрижка и укладка</h3><p>Консультация, мытьё и укладка · 60 мин</p></div><strong>от 1 200 ₴</strong></article>
+<article data-category="hair"><div><h3>Окрашивание</h3><p>Подбор оттенка, окрашивание и уход · 120 мин</p></div><strong>от 2 400 ₴</strong></article>
+<article data-category="care"><div><h3>Восстанавливающий уход</h3><p>Уход по типу волос и лёгкая укладка · 45 мин</p></div><strong>от 950 ₴</strong></article>
+</div></section>
+<section class="wrap booking" id="booking"><div><p class="eyebrow">Запись в салон</p><h2>Найдите время<br>для себя</h2><p>В демонстрационной форме можно проверить, как выглядит запись. Данные остаются на странице.</p></div><form><label>Услуга<select name="service" required><option value="">Выберите услугу</option><option>Стрижка и укладка</option><option>Окрашивание</option><option>Восстанавливающий уход</option></select></label><label>Желаемая дата<input required type="date" name="date"></label><button class="button" type="submit">Проверить запись</button><p class="feedback" role="status"></p></form></section>
+</main><footer class="wrap footer"><a href="index.html">Вернуться в портфолио</a><span>Демонстрационный сайт · Линия</span></footer>
+</body></html>
+

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Моторная — демонстрационный сайт автосервиса с перечнем работ и формой записи.">
+<title>Моторная — автосервис</title>
+<link rel="stylesheet" href="style.css"><script src="demo.js" defer></script>
+</head>
+<body class="garage">
+<header class="wrap top"><a class="brand" href="garage.html">МОТОРНАЯ<span class="accent">.</span></a><nav aria-label="Навигация"><a href="index.html">Портфолио</a><a href="#services">Работы</a><a href="#booking">Запись</a></nav></header>
+<main>
+<section class="wrap demo-hero"><div class="demo-copy"><p class="eyebrow">Автосервис</p><h1>Машина<br>в деле<span class="accent">.</span></h1><p>Диагностика, техобслуживание и ремонт. Проверяем автомобиль, объясняем, что нашли, и согласуем работы до ремонта.</p><a class="button" href="#booking">Записаться в сервис</a></div><div class="demo-image garage-art" role="img" aria-label="Автомобиль в мастерской"></div></section>
+<section class="wrap demo-section" id="services"><div class="section-head"><h2>Работы и цены</h2><p>Ориентиры по стоимости работ без запчастей.</p></div>
+<div class="filters" role="group" aria-label="Категории работ"><button type="button" aria-pressed="true" data-filter="all">Все работы</button><button type="button" aria-pressed="false" data-filter="check">Диагностика</button><button type="button" aria-pressed="false" data-filter="service">Обслуживание</button></div>
+<div class="service-list">
+<article data-category="check"><div><h3>Компьютерная диагностика</h3><p>Считывание ошибок и проверка параметров двигателя</p></div><strong>от 650 ₴</strong></article>
+<article data-category="check"><div><h3>Проверка ходовой</h3><p>Осмотр подвески, рулевого управления и тормозов</p></div><strong>от 550 ₴</strong></article>
+<article data-category="service"><div><h3>Замена масла и фильтра</h3><p>Замена моторного масла, фильтра и проверка уровня</p></div><strong>от 500 ₴</strong></article>
+</div></section>
+<section class="wrap booking" id="booking"><div><p class="eyebrow">Запись в сервис</p><h2>Выберите работу<br>и дату</h2><p>Демонстрационная форма покажет выбранную работу и дату. Данные остаются на странице.</p></div><form><label>Вид работ<select name="service" required><option value="">Выберите работу</option><option>Компьютерная диагностика</option><option>Проверка ходовой</option><option>Замена масла и фильтра</option></select></label><label>Желаемая дата<input required type="date" name="date"></label><button class="button" type="submit">Проверить запись</button><p class="feedback" role="status"></p></form></section>
+</main><footer class="wrap footer"><a href="index.html">Вернуться в портфолио</a><span>Демонстрационный сайт · Моторная</span></footer>
+</body></html>
